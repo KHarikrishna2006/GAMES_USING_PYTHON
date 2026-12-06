@@ -15,10 +15,10 @@ while c<7:
         print("Gaussed number is incorrect !! TRY AGAIN !!  ")
     c+=1
     if(x<a  and  x!=a):
-        print("Number is Too High !!  ")
+        print("Number is Lower than --",a)
     if(x>a  and  x!=a):
-        print("Number is Too Low !!  ")
+        print("Number is Higher than --",a)
 if(c==7):
     print("Choices are OVER !!  ")
-    print(x)
+    print("THE NUMBER IS: ",x)
         
